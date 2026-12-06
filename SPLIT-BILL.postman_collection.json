@@ -1,0 +1,656 @@
+{
+  "info": {
+    "_postman_id": "9c41b211-f6d8-4e1b-b060-586a6b89fb6c",
+    "name": "SPLIT-BILL",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35022777"
+  },
+  "item": [
+    {
+      "name": "PARTICIPANT",
+      "item": [
+        {
+          "name": "ADD NEW PARTICIPANT",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Tony\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/participants",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ALL PARTICIPANTS",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/participants",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET A PARTICIPANT",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/participants/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE A PARTICIPANT",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/participants/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EDIT A PARTICIPANT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Xua\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/participants/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH A PARTICIPANT",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Tony\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/participants/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "participants",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "GROUP",
+      "item": [
+        {
+          "name": "ADD NEW GROUP",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"ORAA\",\n    \"participantIds\": [3, 5]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/groups",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "groups"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ALL GROUPS",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/groups",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "groups"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET A GROUP",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/groups/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "groups",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EDIT A GROUP",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"GG\",\n    \"participantIds\": [1, 2, 3, 4]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/groups/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "groups",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH A GROUP",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"XYZ\",\n    \"participantIds\": [1, 2, 3]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/groups/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "groups",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "EXPENSE",
+      "item": [
+        {
+          "name": "ADD NEW EXPENSE",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"HANGOUT\",\n    \"category\": \"TRAVEL\",\n    \"paidBy\": 3,\n    \"amount\": 1200000\n    // \"initialPaymentAmoun\": 5000000 \n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/expenses?groupId=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ALL EXPENSES",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/expenses?groupId=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "1"
+                },
+                {
+                  "key": "category",
+                  "value": "FOOD",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET AN EXPENSE",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/expenses/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "EDIT AN EXPENSE",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"MOVIE NIGHT\",\n    \"paidBy\": 5,\n    \"category\": \"ENTERTAINMENT\",\n    \"amount\": 250000\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/expenses/2?groupId=2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses",
+                "2"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH AN EXPENSE",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"XYZ GROUPS\",\n    \"participantIds\": [1, 2, 3]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/expenses/2?groupId?",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses",
+                "2"
+              ],
+              "query": [
+                {
+                  "key": "groupId?",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE AN EXPENSE",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/expenses/8",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "expenses",
+                "8"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PAYMENT",
+      "item": [
+        {
+          "name": "ADD NEW PAYMENT",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"expenseId\": 1,\n    \"paidBy\": 3,\n    \"amount\": 41250\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:4110/api/payments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "payments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "LIST ALL PAYMENTS",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/payments?expenseId=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "payments"
+              ],
+              "query": [
+                {
+                  "key": "expenseId",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE PAYMENT",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/payments/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "payments",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "SETLEMENT",
+      "item": [
+        {
+          "name": "GET ALL SETTLEMENT BY GROUP ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:4110/api/settlements?groupId=1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "4110",
+              "path": [
+                "api",
+                "settlements"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "AUDIT",
+      "item": [
+        {
+          "name": "GET ALL DATA",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http:/localhost:4110/api/audits",
+              "host": [
+                "http"
+              ],
+              "port": "",
+              "path": [
+                "localhost:4110",
+                "api",
+                "audits"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
